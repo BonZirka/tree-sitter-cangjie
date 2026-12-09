@@ -1211,7 +1211,14 @@ const M = {
 // The named-argument label is a plain identifier, exactly like call_suffix labels.
     _macro_body_argument: ($) =>
       choice(
-        seq(ident($, 'identifier'), ':', field('value', $._expression)),
+        seq(
+          ident($, 'identifier'),
+          ':',
+          // Macro attribute bodies are raw token trees for cjc: a value is an
+          // expression, or a bare primitive type keyword (`focus: Int64` in an
+          // optics iso), which is not a value anywhere else in the language.
+          field('value', choice($._expression, $._hard_keyword_types)),
+        ),
         $._expression,
       ),
 
