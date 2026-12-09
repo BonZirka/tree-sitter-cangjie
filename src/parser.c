@@ -410,7 +410,7 @@ enum ts_symbol_identifiers {
   alias_sym_property_name = 388,
   alias_sym_quote_newline = 389,
   alias_sym_struct_name = 390,
-  alias_sym_super_or_interface = 391,
+  alias_sym_superclass = 391,
   alias_sym_type_alias_name = 392,
   alias_sym_var_binding_pattern = 393,
   alias_sym_variable_name = 394,
@@ -808,7 +808,7 @@ static const char * const ts_symbol_names[] = {
   [alias_sym_property_name] = "property_name",
   [alias_sym_quote_newline] = "quote_newline",
   [alias_sym_struct_name] = "struct_name",
-  [alias_sym_super_or_interface] = "super_or_interface",
+  [alias_sym_superclass] = "superclass",
   [alias_sym_type_alias_name] = "type_alias_name",
   [alias_sym_var_binding_pattern] = "var_binding_pattern",
   [alias_sym_variable_name] = "variable_name",
@@ -1206,7 +1206,7 @@ static const TSSymbol ts_symbol_map[] = {
   [alias_sym_property_name] = alias_sym_property_name,
   [alias_sym_quote_newline] = alias_sym_quote_newline,
   [alias_sym_struct_name] = alias_sym_struct_name,
-  [alias_sym_super_or_interface] = alias_sym_super_or_interface,
+  [alias_sym_superclass] = alias_sym_superclass,
   [alias_sym_type_alias_name] = alias_sym_type_alias_name,
   [alias_sym_var_binding_pattern] = alias_sym_var_binding_pattern,
   [alias_sym_variable_name] = alias_sym_variable_name,
@@ -2780,7 +2780,7 @@ static const TSSymbolMetadata ts_symbol_metadata[] = {
     .visible = true,
     .named = true,
   },
-  [alias_sym_super_or_interface] = {
+  [alias_sym_superclass] = {
     .visible = true,
     .named = true,
   },
@@ -4105,7 +4105,7 @@ static const TSSymbol ts_alias_sequences[PRODUCTION_ID_COUNT][MAX_ALIAS_SEQUENCE
     [1] = alias_sym_variable_name,
   },
   [32] = {
-    [0] = alias_sym_super_or_interface,
+    [0] = alias_sym_superclass,
   },
   [34] = {
     [1] = alias_sym_struct_name,
@@ -4230,7 +4230,7 @@ static const TSSymbol ts_alias_sequences[PRODUCTION_ID_COUNT][MAX_ALIAS_SEQUENCE
     [1] = alias_sym_variable_name,
   },
   [109] = {
-    [2] = alias_sym_super_or_interface,
+    [2] = alias_sym_superclass,
   },
   [111] = {
     [1] = alias_sym_struct_name,
@@ -4569,7 +4569,7 @@ static const uint16_t ts_non_terminal_alias_map[] = {
     alias_sym_variable_name,
   sym__name, 2,
     sym__name,
-    alias_sym_super_or_interface,
+    alias_sym_superclass,
   sym__literal, 2,
     sym__literal,
     alias_sym_constant_pattern,

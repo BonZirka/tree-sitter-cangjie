@@ -702,7 +702,7 @@
           "named": true
         },
         {
-          "type": "super_or_interface",
+          "type": "superclass",
           "named": true
         },
         {
@@ -1046,7 +1046,7 @@
           "named": true
         },
         {
-          "type": "super_or_interface",
+          "type": "superclass",
           "named": true
         },
         {
@@ -1175,7 +1175,7 @@
           "named": true
         },
         {
-          "type": "super_or_interface",
+          "type": "superclass",
           "named": true
         },
         {
@@ -1675,7 +1675,7 @@
           "named": true
         },
         {
-          "type": "super_or_interface",
+          "type": "superclass",
           "named": true
         },
         {
@@ -3461,7 +3461,7 @@
           "named": true
         },
         {
-          "type": "super_or_interface",
+          "type": "superclass",
           "named": true
         },
         {
@@ -3510,7 +3510,7 @@
     }
   },
   {
-    "type": "super_or_interface",
+    "type": "superclass",
     "named": true,
     "fields": {},
     "children": {

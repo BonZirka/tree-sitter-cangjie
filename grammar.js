@@ -574,7 +574,7 @@ const M = {
       prec.left(
         seq(
           optional(seq($._super_interfaces, '&')),
-          seq(alias($._name, $.super_or_interface), optional($.type_arguments)),
+          seq(alias($._name, $.superclass), optional($.type_arguments)),
         ),
       ),
     extend_type: ($) => seq(optional($.type_parameters), $._type),

@@ -3765,7 +3765,7 @@
                   "name": "_name"
                 },
                 "named": true,
-                "value": "super_or_interface"
+                "value": "superclass"
               },
               {
                 "type": "CHOICE",
